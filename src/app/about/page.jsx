@@ -152,14 +152,30 @@ export default function AboutPage() {
               <span className="mt-1 block text-ink-soft">{founder.company}</span>
             </p>
 
-            <ul className="mt-8 grid grid-cols-2 gap-6 border-y border-line py-6">
-              {founder.stats.map((stat) => (
-                <li key={stat.value}>
-                  <span className="block font-display text-4xl text-chilli">{stat.value}</span>
-                  <span className="mt-1 block text-sm text-ink-soft">{stat.label}</span>
-                </li>
-              ))}
-            </ul>
+            <div className="mt-8 border-y border-line py-6">
+              <ul className="grid grid-cols-2 gap-6">
+                {founder.stats.map((stat) => (
+                  <li key={stat.value}>
+                    <span className="block font-display text-4xl text-chilli">{stat.value}</span>
+                    <span className="mt-1 block text-sm text-ink-soft">{stat.label}</span>
+                  </li>
+                ))}
+              </ul>
+              {founder.regions?.length > 0 && (
+                <div className="mt-6 border-t border-line pt-5">
+                  <p id="founder-regions" className="text-xs font-medium tracking-eyebrow text-ink-soft uppercase">
+                    Regions
+                  </p>
+                  <ul aria-labelledby="founder-regions" className="mt-3 flex flex-wrap gap-2">
+                    {founder.regions.map((region) => (
+                      <li key={region} className="rounded-full border border-line bg-parchment px-3 py-1 text-sm text-ink">
+                        {region}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
           </Reveal>
 
           <Reveal delay={0.08} className="lg:col-span-6 lg:col-start-7">

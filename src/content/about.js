@@ -85,11 +85,13 @@ export const about = {
     photo: null,
     stats: [
       { value: "10+ years", label: "of professional experience" },
-      { value: "India & USA", label: "Experience across two markets" },
+      { value: "Global", label: "Experience across international markets" },
     ],
+    // Shown under the stats, as the markets behind "Global".
+    regions: ["India", "USA", "North America", "Europe", "Middle East", "Asia", "Africa"],
     body: [
       "Swapnil Bambale founded Anuratna with a passion for international trade, entrepreneurship and creating global opportunities for Indian products.",
-      "With over ten years of professional experience across India and the United States, Swapnil brings expertise in strategic sourcing, global supply chain management, supplier development, commercial negotiations and international business operations.",
+      "With over ten years of professional experience across international markets, including India, the USA, North America, Europe, the Middle East, Asia and Africa, Swapnil brings expertise in strategic sourcing, global supply chain management, supplier development, commercial negotiations and international business operations.",
       "His professional journey includes working with globally recognized organizations such as Tesla, Lucid Motors and Bharat Petroleum, along with the experience of working in fast-growing American startups.",
       "Having worked in highly demanding global supply chain environments, Swapnil recognized the opportunity to apply international sourcing standards, structured supplier development practices and commercial discipline to India’s agricultural and trading ecosystem.",
     ],
