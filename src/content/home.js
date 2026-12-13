@@ -11,7 +11,7 @@
  * Anuratna before launch.
  */
 export const hero = {
-  eyebrow: "Sourcing · Export · Import",
+  eyebrow: "Export · Import",
   headline: ["From India", "to the World"],
   tagline: "Rooted in India. Trusted Worldwide.",
   intro:
