@@ -47,8 +47,8 @@ export const productCategories = [
     name: "Spices",
     tagline: "Pure. Natural. Authentic.",
     summary:
-      "Indian spices, starting with single-ingredient ginger, garlic and red chilli powders. Available in retail packs, with bulk and export supply on enquiry.",
-    range: "Ginger, garlic and red chilli powders",
+      "Indian spices, starting with single-ingredient ginger, garlic, red chilli and turmeric powders. Available in retail packs, with bulk and export supply on enquiry.",
+    range: "Ginger, garlic, red chilli and turmeric powders",
   },
   {
     slug: "agricultural-products",
@@ -209,6 +209,48 @@ export const products = [
     },
     // 1200×630 social-sharing image (pouch on the product's tint colour)
     ogImage: "/images/og/red-chilli-powder.jpg",
+  },
+  {
+    slug: "turmeric-powder",
+    category: "spices",
+    name: "Turmeric Powder",
+    hindiName: "Haldi",
+    ingredient: "Turmeric",
+    flavour: "Earthy, warm and gently bitter",
+    summary:
+      "Ground dried turmeric root — the golden colour and earthy warmth at the heart of dals, curries, sabzis and pickles.",
+    metaDescription:
+      "Anuratna Turmeric Powder (Haldi) — golden colour and earthy warmth for dals, curries, sabzis, rice and pickles. Product of India. Enquire for bulk, export or retail supply.",
+    description: [
+      "Turmeric powder — haldi — is made by drying turmeric root and grinding it into a fine golden powder. Its flavour is earthy and warm, with a gentle bitterness and a hint of pepper, and it gives food its familiar sunny yellow colour.",
+      "It is one of the most used spices in Indian cooking: a pinch goes into most dals, curries and vegetable dishes, and it is just as much a part of pickles, rice dishes and marinades.",
+    ],
+    kitchenUses: [
+      "Dals, sambar and lentil dishes",
+      "Curries, gravies and sabzis",
+      "Rice dishes such as khichdi and lemon rice",
+      "Pickles and chutneys",
+      "Marinades for paneer, fish and meat",
+      "Haldi doodh (turmeric milk) and other warm drinks",
+    ],
+    businessUses: [
+      "Curry powders and masala blends",
+      "Pickles, sauces and chutneys",
+      "Snack and namkeen seasonings",
+      "Ready-to-cook and instant mixes",
+      "Ready-to-eat meals",
+    ],
+    tip: "A little turmeric goes a long way — ¼–½ teaspoon is plenty for a pot of dal for four. Add it with the other ground spices or early in cooking so its raw edge mellows, and keep the heat moderate so it doesn’t burn.",
+    specifications: baseSpecifications("Turmeric"),
+    tint: "bg-[#f3d98f]",
+    image: {
+      src: "/images/products/turmeric-powder-pouch.png",
+      width: 627,
+      height: 929,
+      alt: "Anuratna Turmeric Powder (Haldi) in a green and gold stand-up pouch",
+    },
+    // 1200×630 social-sharing image (pouch on the product's tint colour)
+    ogImage: "/images/og/turmeric-powder.jpg",
   },
 ];
 

@@ -112,7 +112,7 @@ export default async function ArticlePage({ params }) {
                 <h2 id="spices-title" className="text-3xl">
                   Spices in this article
                 </h2>
-                <ul className="mt-6 grid gap-4 sm:grid-cols-3">
+                <ul className={`mt-6 grid gap-4 ${spices.length > 3 ? "grid-cols-2 sm:grid-cols-4" : "sm:grid-cols-3"}`}>
                   {spices.map((p) => (
                     <li key={p.slug}>
                       <Link

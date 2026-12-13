@@ -1,6 +1,6 @@
 # Anuratna — brand website
 
-Website for Anuratna Global Exports and Imports, an India-based international trading, sourcing, export and import company. Its first product categories are spices (currently ginger, garlic and red chilli powders) and agricultural products. The site is built to take on more categories without a redesign.
+Website for Anuratna Global Exports and Imports, an India-based international trading, sourcing, export and import company. Its first product categories are spices (currently ginger, garlic, red chilli and turmeric powders) and agricultural products. The site is built to take on more categories without a redesign.
 
 Built with Next.js (App Router, JavaScript), Tailwind CSS, Motion and Lucide icons. All pages are statically generated. There is no database or backend: enquiries go to Static Forms, and the storytelling video is hosted on Cloudinary.
 

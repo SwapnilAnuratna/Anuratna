@@ -38,8 +38,8 @@ export const quality = {
     eyebrow: "On our spice packs",
     title: "What our label tells you",
     items: [
-      { term: "Ingredient", detail: "The single spice inside — ginger, garlic or red chilli." },
-      { term: "Hindi name", detail: "Sonth, Lahsun or Lal Mirch, as the spice is known in Indian kitchens." },
+      { term: "Ingredient", detail: "The single spice inside — ginger, garlic, red chilli or turmeric." },
+      { term: "Hindi name", detail: "Sonth, Lahsun, Lal Mirch or Haldi, as the spice is known in Indian kitchens." },
       { term: "Origin", detail: "Product of India." },
       { term: "Net weight", detail: "Clearly stated on every pack. Pack sizes are supplied on demand." },
     ],

@@ -7,9 +7,9 @@ import CategoryList from "@/components/products/CategoryList";
 import { featured } from "@/content/home";
 import { products } from "@/content/products";
 
-/** Product categories, with the first few products shown as cards. */
+/** Product categories, with the first four products shown as cards (2 × 2, or one row on wide screens). */
 export default function FeaturedProducts() {
-  const shown = products.slice(0, 3);
+  const shown = products.slice(0, 4);
 
   return (
     <section aria-labelledby="featured-title" className="bg-cream py-20 sm:py-28">
@@ -24,11 +24,11 @@ export default function FeaturedProducts() {
 
         <CategoryList className="mx-auto mt-16 max-w-5xl" />
 
-        <ul className="mt-20 grid gap-x-10 gap-y-16 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-12">
+        <ul className="mt-20 grid gap-x-10 gap-y-16 sm:grid-cols-2 lg:gap-x-12 xl:grid-cols-4 xl:gap-x-10">
           {shown.map((product, i) => (
-            <li key={product.slug} className={i === 2 ? "sm:col-span-2 sm:mx-auto sm:w-1/2 lg:col-span-1 lg:w-auto" : undefined}>
+            <li key={product.slug}>
               <Reveal delay={i * 0.08}>
-                <ProductCard product={product} />
+                <ProductCard product={product} sizes="(min-width: 1280px) 12vw, (min-width: 640px) 26vw, 50vw" />
               </Reveal>
             </li>
           ))}

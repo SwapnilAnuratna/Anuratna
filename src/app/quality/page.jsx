@@ -3,6 +3,7 @@ import Container from "@/components/ui/Container";
 import SectionHeading from "@/components/ui/SectionHeading";
 import { LinkButton } from "@/components/ui/Button";
 import { LeafSprig, OrnamentDivider } from "@/components/ui/Ornaments";
+import { cn } from "@/components/ui/cn";
 import Reveal from "@/components/motion/Reveal";
 import PageHeader from "@/components/sections/PageHeader";
 import NumberedPoints from "@/components/sections/NumberedPoints";
@@ -31,7 +32,7 @@ export default function QualityPage() {
       <section aria-labelledby="label-title" className="paper py-20 sm:py-28">
         <Container className="grid items-center gap-14 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-6">
-            {/* All three pouches, each on its own tint, slightly overlapping */}
+            {/* Every pouch in a slightly overlapping row; the inner ones sit raised, in front */}
             <div className="relative flex items-end justify-center rounded-sm bg-sand/70 px-4 pt-12 pb-8 sm:px-8">
               {products.map((product, i) => (
                 <Image
@@ -40,10 +41,12 @@ export default function QualityPage() {
                   alt={product.image.alt}
                   width={product.image.width}
                   height={product.image.height}
-                  sizes="(min-width: 1024px) 16vw, 30vw"
-                  className={`w-[34%] max-w-52 drop-shadow-[0_18px_16px_rgb(58_35_24/0.22)] ${
-                    i === 1 ? "relative z-10 -mx-[3%] -translate-y-[6%]" : ""
-                  }`}
+                  sizes="(min-width: 1024px) 13vw, 24vw"
+                  className={cn(
+                    "w-[28%] max-w-44 drop-shadow-[0_18px_16px_rgb(58_35_24/0.22)]",
+                    i > 0 && "-ml-[5%]",
+                    i > 0 && i < products.length - 1 && "relative z-10 -translate-y-[6%]",
+                  )}
                 />
               ))}
             </div>

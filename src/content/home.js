@@ -50,7 +50,7 @@ export const featured = {
   eyebrow: "What We Trade",
   title: "Spices and agricultural products",
   intro:
-    "We are starting with spices and agricultural products, and we are built to add more categories. Our spice range begins with three single-ingredient powders.",
+    "We are starting with spices and agricultural products, and we are built to add more categories. Our spice range begins with four single-ingredient powders.",
 };
 
 // A shortened version of Anuratna's own "Our Story" copy; the full text is in

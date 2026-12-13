@@ -22,14 +22,14 @@ export const articles = [
     title: "Everyday Tadka Dal with Ginger, Garlic & Red Chilli",
     category: "recipe",
     excerpt:
-      "A comforting weeknight dal that brings all three spices together in one sizzling tempering.",
+      "A comforting weeknight dal: turmeric in the pot, then ginger, garlic and red chilli in one sizzling tempering.",
     metaDescription:
-      "An easy tadka dal recipe using ginger powder, garlic powder and red chilli powder — a comforting weeknight dal finished with a sizzling spiced tempering.",
-    spices: ["ginger-powder", "garlic-powder", "red-chilli-powder"],
+      "An easy tadka dal recipe using turmeric, ginger, garlic and red chilli powders — a comforting weeknight dal finished with a sizzling spiced tempering.",
+    spices: ["ginger-powder", "garlic-powder", "red-chilli-powder", "turmeric-powder"],
     publishedAt: null,
     intro: [
       "Few dishes are as comforting — or as forgiving — as a simple tadka dal. Soft, simmered lentils are finished with a tadka (tempering): spices sizzled in hot ghee or oil and poured over the dal just before serving.",
-      "Using ginger, garlic and red chilli powders keeps the prep quick: no peeling, grating or chopping beyond an onion and a tomato.",
+      "Using turmeric, ginger, garlic and red chilli powders keeps the prep quick: no peeling, grating or chopping beyond an onion and a tomato.",
     ],
     recipe: {
       serves: "4",
@@ -41,7 +41,7 @@ export const articles = [
           items: [
             "1 cup toor dal (split pigeon peas), rinsed until the water runs clear",
             "3 cups water",
-            "½ teaspoon ground turmeric",
+            "½ teaspoon Anuratna Turmeric Powder",
             "Salt, to taste",
           ],
         },
@@ -228,6 +228,63 @@ export const articles = [
       {
         type: "tip",
         text: "Store chilli powder airtight, away from light and heat, to help it keep its colour. Use a dry spoon, and wash your hands after handling it — and avoid touching your eyes.",
+      },
+    ],
+  },
+  {
+    slug: "cooking-with-turmeric-powder",
+    title: "Cooking with Turmeric Powder: Colour, Flavour and Timing",
+    category: "guide",
+    excerpt:
+      "How much to use, when to add it, and how to get turmeric’s golden colour without any raw or bitter taste.",
+    metaDescription:
+      "A practical guide to cooking with turmeric powder (haldi): how much to use, when to add it, cooking out its raw taste, everyday uses and how to deal with turmeric stains.",
+    spices: ["turmeric-powder"],
+    publishedAt: null,
+    intro: [
+      "Turmeric powder — haldi — is one of the quietest workers in an Indian kitchen. Most dals, curries and vegetable dishes get a pinch, and while it is rarely the loudest flavour on the plate, food tastes and looks noticeably flat without it.",
+    ],
+    body: [
+      { type: "h2", text: "What turmeric brings to a dish" },
+      {
+        type: "p",
+        text: "Turmeric does two things: it gives food a warm golden-yellow colour, and it adds an earthy, slightly bitter, peppery depth that rounds out other spices. It is a background spice — its job is to support, not to dominate.",
+      },
+      { type: "h2", text: "How much to use" },
+      {
+        type: "p",
+        text: "Less than you might think. As a rough guide, ¼–½ teaspoon is enough for a pot of dal or curry for four. Too much turmeric doesn’t make a dish more flavourful — it makes it bitter and dusty-tasting. Start small; you can always add a little more next time.",
+      },
+      { type: "h2", text: "When to add it" },
+      {
+        type: "ul",
+        items: [
+          "In dals: add it to the lentils and water at the start of cooking, so it simmers through.",
+          "In curries and sabzis: stir it into the oil with the other ground spices, after the onions, for a few seconds before adding tomatoes or vegetables.",
+          "In rice dishes: add it to the tempering, or to the cooking water, for an even golden colour.",
+          "In marinades: mix it with yoghurt, salt and other spices before coating paneer, fish or meat.",
+        ],
+      },
+      { type: "h2", text: "Cook out the raw taste" },
+      {
+        type: "p",
+        text: "Raw turmeric can taste chalky and bitter. A brief sizzle in oil, or a good simmer in liquid, mellows it. If a dish tastes slightly bitter or ‘raw’, turmeric added too late is a common cause. Keep the heat moderate when frying it, though: burnt turmeric turns dark and acrid.",
+      },
+      { type: "h2", text: "Everyday uses" },
+      {
+        type: "ul",
+        items: [
+          "Dals, sambar and khichdi",
+          "Potato, cauliflower and other dry sabzis",
+          "Lemon rice, pulao and biryani",
+          "Pickles, especially lime and mango",
+          "Egg bhurji, omelettes and savoury pancakes",
+          "Haldi doodh — warm milk with a pinch of turmeric",
+        ],
+      },
+      {
+        type: "tip",
+        text: "Turmeric stains easily. Use a steel or glass bowl for turmeric marinades, wipe spills on counters straight away, and wash wooden spoons promptly. Store the powder airtight, away from light, heat and moisture, and always use a dry spoon.",
       },
     ],
   },
