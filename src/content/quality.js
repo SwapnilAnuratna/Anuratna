@@ -41,7 +41,7 @@ export const quality = {
       { term: "Ingredient", detail: "The single spice inside — ginger, garlic or red chilli." },
       { term: "Hindi name", detail: "Sonth, Lahsun or Lal Mirch, as the spice is known in Indian kitchens." },
       { term: "Origin", detail: "Product of India." },
-      { term: "Net weight", detail: "200 g on our retail pack." },
+      { term: "Net weight", detail: "Clearly stated on every pack. Pack sizes are supplied on demand." },
     ],
   },
 };

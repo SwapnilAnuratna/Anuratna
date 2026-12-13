@@ -3,14 +3,13 @@
  *
  * FACTS vs DESCRIPTION
  * - Stated as Anuratna facts: only what is printed on the supplied packaging
- *   (single ingredient, Product of India, NET WT. 200 g) or confirmed by
- *   Anuratna.
+ *   (single ingredient, Product of India) or confirmed by Anuratna. Pack
+ *   sizes are supplied on demand.
  * - `flavour`, `summary`, `description`, uses and tips are general culinary
  *   descriptions of the spice itself — not claims about Anuratna's sourcing,
  *   processing, quality grades or health benefits.
- * - Every specification Anuratna has not supplied is `null`. Pages render a
- *   "to be confirmed" placeholder (or hide the row — see
- *   `site.showPlaceholders`). Fill these in as soon as they are confirmed.
+ * - Product specifications list confirmed facts only; unconfirmed ones are
+ *   left out rather than shown as "to be confirmed".
  *
  * CATEGORIES
  * Anuratna is a multi-category trading company. Every product belongs to one
@@ -62,25 +61,25 @@ export const productCategories = [
   },
 ];
 
-/** Printed on every supplied pack (confirmed OK to show). */
+/**
+ * Pack facts (confirmed OK to show). Pack sizes are supplied on demand, so
+ * no fixed weight is stated on the site.
+ */
 export const packFacts = {
   origin: "Product of India",
   country: "India",
-  netWeight: "200 g",
+  packSizes: "Supplied on demand",
 };
 
-/** Specification rows shared by all products. `null` = not yet supplied. */
+/**
+ * Specification rows shared by all products: confirmed facts only. Add a row
+ * here (e.g. shelf life, moisture, mesh size) once Anuratna confirms it.
+ */
 function baseSpecifications(ingredient) {
   return [
     { label: "Ingredient", value: ingredient },
     { label: "Country of origin", value: packFacts.country },
-    { label: "Retail pack", value: `${packFacts.netWeight} (net weight, as printed on pack)` },
-    { label: "Other pack sizes", value: null },
-    { label: "Bulk / wholesale packaging", value: null },
-    { label: "Shelf life", value: null },
-    { label: "Storage instructions", value: null },
-    { label: "Particle size (mesh)", value: null },
-    { label: "Moisture content", value: null },
+    { label: "Pack sizes", value: packFacts.packSizes },
   ];
 }
 
@@ -200,12 +199,7 @@ export const products = [
       "Ready-to-eat meals",
     ],
     tip: "Bloom chilli powder for a few seconds in warm oil to deepen its flavour and colour — keep the heat moderate so it doesn’t burn and turn bitter.",
-    specifications: [
-      ...baseSpecifications("Red Chilli"),
-      { label: "Chilli variety", value: null },
-      { label: "Heat level (SHU)", value: null },
-      { label: "Colour value (ASTA)", value: null },
-    ],
+    specifications: baseSpecifications("Red Chilli"),
     tint: "bg-[#ecc9b6]",
     image: {
       src: "/images/products/red-chilli-powder-pouch.png",

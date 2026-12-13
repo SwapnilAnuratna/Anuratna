@@ -84,12 +84,12 @@ export const about = {
     // { src: "/images/about/swapnil-bambale.webp", alt: "Swapnil Bambale, Founder & CEO of Anuratna" }
     photo: null,
     stats: [
-      { value: "9+ years", label: "of professional experience" },
+      { value: "10+ years", label: "of professional experience" },
       { value: "India & USA", label: "Experience across two markets" },
     ],
     body: [
       "Swapnil Bambale founded Anuratna with a passion for international trade, entrepreneurship and creating global opportunities for Indian products.",
-      "With over nine years of professional experience across India and the United States, Swapnil brings expertise in strategic sourcing, global supply chain management, supplier development, commercial negotiations and international business operations.",
+      "With over ten years of professional experience across India and the United States, Swapnil brings expertise in strategic sourcing, global supply chain management, supplier development, commercial negotiations and international business operations.",
       "His professional journey includes working with globally recognized organizations such as Tesla, Lucid Motors and Bharat Petroleum, along with the experience of working in fast-growing American startups.",
       "Having worked in highly demanding global supply chain environments, Swapnil recognized the opportunity to apply international sourcing standards, structured supplier development practices and commercial discipline to India’s agricultural and trading ecosystem.",
     ],
@@ -99,7 +99,6 @@ export const about = {
     message: {
       eyebrow: "A Message from Our Founder",
       paragraphs: [
-        "Having worked across India and the United States, I have witnessed the importance of quality, trust, transparency and strong supplier relationships in global business.",
         "India has tremendous potential to serve international markets. Through Anuratna, my vision is to combine our local strengths with global business practices and create meaningful opportunities for farmers, producers and business partners.",
         "I want Anuratna to become a name that customers worldwide associate with reliability, integrity and long-term partnerships.",
       ],

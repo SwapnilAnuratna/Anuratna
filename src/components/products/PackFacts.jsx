@@ -1,12 +1,12 @@
 import { packFacts } from "@/content/products";
 import { cn } from "@/components/ui/cn";
 
-/** The three facts printed on every pack: ingredient, origin, net weight. */
+/** Key pack facts: ingredient, origin and pack size (supplied on demand). */
 export default function PackFacts({ product, className }) {
   const facts = [
     ["Ingredient", product.ingredient],
     ["Origin", packFacts.country],
-    ["Net wt.", packFacts.netWeight],
+    ["Pack size", "On demand"],
   ];
   return (
     <dl className={cn("grid grid-cols-3 divide-x divide-line border-y border-line", className)}>
